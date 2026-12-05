@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **This repository is archived.** `l3gd20-registers` now lives in
 > [sunsided/l3gd20](https://github.com/sunsided/l3gd20/tree/main/l3gd20-registers), next to the driver.
-> Releases from 0.3 on are tagged `l3gd20-registers-vX.Y.Z` there; issues and pull requests go there too.
+> New releases are tagged `l3gd20-registers-vX.Y.Z` there; issues and pull requests go there too.
 
 [![Crates.io][crates-image]][crates-link]
 [![Docs][docs-image]][docs-link]
